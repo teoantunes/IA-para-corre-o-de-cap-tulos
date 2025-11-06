@@ -1,0 +1,5 @@
+{
+  "name": "Corretor de Texto Acadêmico",
+  "description": "Uma aplicação web para corrigir e refinar textos acadêmicos na área de educação, sexualidade e relações de gênero, utilizando um modelo de IA com regras específicas para manter um tom humano, acadêmico e conciliador.",
+  "requestFramePermissions": []
+}
